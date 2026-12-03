@@ -20,7 +20,7 @@
 ## What the paper proves
 
 Grothendieck's Hodge-type standard conjecture asks for the positivity of the intersection form on algebraic classes; in
-characteristic \(p\) there is no archimedean place at which a rational form can be seen to be positive. This paper
+characteristic $p$ there is no archimedean place at which a rational form can be seen to be positive. This paper
 studies the space of all rational structures on the primitive Tate classes of a variety over a finite field — the
 motive of the motive — and proves that it is a finite union of strata indexed by one residue class of the negative
 index modulo four, determined by the finite places.
@@ -62,7 +62,7 @@ cannot cross the Hasse barrier into positivity. Positivity is recovered only at 
 group, and this is where the Lefschetz conjecture enters.
 
 The Shimura-variety computation turns the abstract identity into a concrete one: the periodic Temperley–Lieb Gram
-matrix of the Hecke action is the spin flip at every parameter. The fourfold over \(\mathbb{Q}(\zeta_{16})^{+}\)
+matrix of the Hecke action is the spin flip at every parameter. The fourfold over $\mathbb{Q}(\zeta_{16})^{+}$
 computed in the second paper is the worked example where every object of the theory can be written down.
 
 ## What is in this repository
@@ -98,7 +98,7 @@ theorem.
 ## Computations and verification
 
 `computations/` contains the scripts and outputs of every exact computation: spin flips, Arthur–Lefschetz, Hasse
-invariants, blocks of fourfolds, split primes, Brandt modules, even unimodular lattices, the spectrum of \(G_g\), and
+invariants, blocks of fourfolds, split primes, Brandt modules, even unimodular lattices, the spectrum of $G_g$, and
 degenerate Lagrange–Bezout data. The outputs are frozen; the scripts recompute them.
 
 ## Reproducing the paper
