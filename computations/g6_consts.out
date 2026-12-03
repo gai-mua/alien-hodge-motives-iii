@@ -1,0 +1,5 @@
+degree 3 mult 2: constant [T - 2, 4; T + 2, 3] leading-constant sign 1  trace coeff T^3 + 2*T^2 + 2*T - 20
+degree 3 mult 2: constant [T - 2, 3; T + 2, 4] leading-constant sign -1  trace coeff -T^3 + 2*T^2 - 2*T - 20
+degree 4 mult 1: constant [T - 2, 5; T + 2, 3] leading-constant sign -1  trace coeff T^3 - 4*T^2 + 12*T - 40
+degree 4 mult 1: constant [T - 2, 3; T + 2, 5] leading-constant sign -1  trace coeff -T^3 - 4*T^2 - 12*T - 40
+trace G6 = -160

@@ -1,0 +1,21 @@
+g = 2: Newton polygon segments [slope, length] = [[-1, 1], [0, 1]]
+   number n_j of eigenvalues vanishing to order j = 0..1: [1, 1]
+   multiplicities m_j of Sym^{2j} in (C^2)^(x)g:       [1, 1]   equal: 1
+   sum_j j n_j = 1   t_g = 1   ord_s det = 1
+   least eigenvalue = kappa s^1 + O(s^2), kappa = 1 = matrix(0,2)
+g = 4: Newton polygon segments [slope, length] = [[-2, 1], [-1, 3], [0, 2]]
+   number n_j of eigenvalues vanishing to order j = 0..2: [2, 3, 1]
+   multiplicities m_j of Sym^{2j} in (C^2)^(x)g:       [2, 3, 1]   equal: 1
+   sum_j j n_j = 5   t_g = 5   ord_s det = 5
+   least eigenvalue = kappa s^2 + O(s^3), kappa = 2/9 = [2, 1; 3, -2]
+g = 6: Newton polygon segments [slope, length] = [[-3, 1], [-2, 5], [-1, 9], [0, 5]]
+   number n_j of eigenvalues vanishing to order j = 0..3: [5, 9, 5, 1]
+   multiplicities m_j of Sym^{2j} in (C^2)^(x)g:       [5, 9, 5, 1]   equal: 1
+   sum_j j n_j = 22   t_g = 22   ord_s det = 22
+   least eigenvalue = kappa s^3 + O(s^4), kappa = 4/195 = [2, 2; 3, -1; 5, -1; 13, -1]
+g = 8: interpolation through 281 points, checked at s = 281 and 847
+g = 8: Newton polygon segments [slope, length] = [[-4, 1], [-3, 7], [-2, 20], [-1, 28], [0, 14]]
+   number n_j of eigenvalues vanishing to order j = 0..4: [14, 28, 20, 7, 1]
+   multiplicities m_j of Sym^{2j} in (C^2)^(x)g:       [14, 28, 20, 7, 1]   equal: 1
+   sum_j j n_j = 93   t_g = 93   ord_s det = 93
+   least eigenvalue = kappa s^4 + O(s^5), kappa = 16/15575 = [2, 4; 5, -2; 7, -1; 89, -1]

@@ -1,0 +1,30 @@
+g=2 q=3 n=2  Gram [1, 1, -1, []]   hyperbolic [1, 1, -1, []]   equal: 1
+g=2 q=5 n=2  Gram [1, 1, -1, []]   hyperbolic [1, 1, -1, []]   equal: 1
+g=2 q=7 n=2  Gram [1, 1, -1, []]   hyperbolic [1, 1, -1, []]   equal: 1
+g=2 q=9 n=2  Gram [1, 1, -1, []]   hyperbolic [1, 1, -1, []]   equal: 1
+g=2 q=25 n=2  Gram [1, 1, -1, []]   hyperbolic [1, 1, -1, []]   equal: 1
+g=4 q=3 n=6  Gram [3, 3, -1, [2]]   hyperbolic [3, 3, -1, [2]]   equal: 1
+g=4 q=5 n=6  Gram [3, 3, -1, [2]]   hyperbolic [3, 3, -1, [2]]   equal: 1
+g=4 q=7 n=6  Gram [3, 3, -1, [2]]   hyperbolic [3, 3, -1, [2]]   equal: 1
+g=4 q=9 n=6  Gram [3, 3, -1, [2]]   hyperbolic [3, 3, -1, [2]]   equal: 1
+g=4 q=25 n=6  Gram [3, 3, -1, [2]]   hyperbolic [3, 3, -1, [2]]   equal: 1
+g=6 q=3 n=20  Gram [10, 10, 1, [2]]   hyperbolic [10, 10, 1, [2]]   equal: 1
+g=6 q=5 n=20  Gram [10, 10, 1, [2]]   hyperbolic [10, 10, 1, [2]]   equal: 1
+g=6 q=7 n=20  Gram [10, 10, 1, [2]]   hyperbolic [10, 10, 1, [2]]   equal: 1
+g=6 q=9 n=20  Gram [10, 10, 1, [2]]   hyperbolic [10, 10, 1, [2]]   equal: 1
+g=6 q=25 n=20  Gram [10, 10, 1, [2]]   hyperbolic [10, 10, 1, [2]]   equal: 1
+g=8 q=3 n=70  Gram [35, 35, -1, [2]]   hyperbolic [35, 35, -1, [2]]   equal: 1
+g=8 q=5 n=70  Gram [35, 35, -1, [2]]   hyperbolic [35, 35, -1, [2]]   equal: 1
+g=8 q=7 n=70  Gram [35, 35, -1, [2]]   hyperbolic [35, 35, -1, [2]]   equal: 1
+g=8 q=9 n=70  Gram [35, 35, -1, [2]]   hyperbolic [35, 35, -1, [2]]   equal: 1
+  ***   at top-level: ...,my(M=mapget(EG,[g,q]),I=inv(M),H=hyp(#M));pri
+  ***                                             ^---------------------
+  ***   in function inv: ...select(s->hasse(d,s)==-1,primesof(d))]
+  ***                                                ^-------------
+  ***   in function primesof: ...y(S=[2]);for(i=1,#d,my(f=factor(abs(numerator(
+  ***                                                     ^---------------------
+  *** factor: the PARI stack overflows !
+  current stack size: 8000000 (7.629 Mbytes)
+  [hint] set 'parisizemax' to a nonzero value in your GPRC
+
+... skipping file 'eisenstein_check.gp'

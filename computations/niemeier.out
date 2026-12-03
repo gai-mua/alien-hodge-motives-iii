@@ -1,0 +1,16 @@
+m(24) = 1027637932586061520960267/129477933340026851560636148613120000000; sum over the 24 Niemeier lattices equal: True
+Theorem E: 24 parameters, distinct True, dimension 24 and character of the trivial representation: True; tempered ones: []
+rank 16: Delta_11[4]+[7]+[1] has dimension 16, character of the trivial representation: True
+c_8(p) = p^3 tr c_p([7]+[1]): True
+c_16(p) = p^7 tr c_p([15]+[1]): True
+c_24(p) = p^11 tr c_p([23]+[1]): True
+Theorem A eigenvalue = p^7 tr c_p(Delta_11[4]+[7]+[1]): True
+Theorem A at p = 2 (tau(2) = -24), columns E8+E8, D16^+: [[14670, 12870], [18225, 20025]]; equals kneser16.gp: True
+lambda_p > 16 p^7 for 3 <= p < 10^4, using only |tau(p)| <= 2 p^(11/2): True
+p = 2: tau = -24, k_p = 45, N_p(E8+E8, D16+) = 18225, N_p(D16+, E8+E8) = 12870, lambda_p = 1800, lambda_p/(16 p^7) = 0.879, 691 | 1 + p^11 - tau(p): True
+p = 3: tau = 252, k_p = 10240, N_p(E8+E8, D16+) = 4147200, N_p(D16+, E8+E8) = 2928640, lambda_p = 100800, lambda_p/(16 p^7) = 2.881, 691 | 1 + p^11 - tau(p): True
+p = 5: tau = 4830, k_p = 11022336, N_p(E8+E8, D16+) = 4464046080, N_p(D16+, E8+E8) = 3152388096, lambda_p = 13038480, lambda_p/(16 p^7) = 10.431, 691 | 1 + p^11 - tau(p): True
+p = 7: tau = -16744, k_p = 1144627200, N_p(E8+E8, D16+) = 463574016000, N_p(D16+, E8+E8) = 327363379200, lambda_p = 323680000, lambda_p/(16 p^7) = 24.565, 691 | 1 + p^11 - tau(p): True
+p = 11: tau = 534612, k_p = 604479744000, N_p(E8+E8, D16+) = 244814296320000, N_p(D16+, E8+E8) = 172881206784000, lambda_p = 29333324736, lambda_p/(16 p^7) = 94.079, 691 | 1 + p^11 - tau(p): True
+p = 13: tau = -577738, k_p = 6172710727680, N_p(E8+E8, D16+) = 2499947844710400, N_p(D16+, E8+E8) = 1765395268116480, lambda_p = 148034429200, lambda_p/(16 p^7) = 147.448, 691 | 1 + p^11 - tau(p): True
+ALL PASS

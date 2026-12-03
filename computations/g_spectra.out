@@ -1,0 +1,43 @@
+g = 2: size 2, t_g = 1
+  charpoly factors: [x + (-T + 2), 1; x + (T + 2), 1]
+  det = [T - 2, 1; T + 2, 1]   det^2 == (T^2-4)^(2 t_g): 1
+  T = -5/2: signature of (-1)^(g/2) G = [1, 1]
+  T = -1/2: signature of (-1)^(g/2) G = [2, 0]
+  T = 0: signature of (-1)^(g/2) G = [2, 0]
+  T = 3/2: signature of (-1)^(g/2) G = [2, 0]
+  T = 5/2: signature of (-1)^(g/2) G = [1, 1]
+  T = 82/9: signature of (-1)^(g/2) G = [1, 1]
+  T = 2: rank 1   Catalan C_(g/2) = 1
+  T = -2: rank 1   Catalan C_(g/2) = 1
+g = 4: size 6, t_g = 5
+  charpoly factors: [x + (T^2 - 4), 2; x^2 + (-T^2 - 3*T - 8)*x + (T^3 - 2*T^2 - 4*T + 8), 1; x^2 + (-T^2 + 3*T - 8)*x + (-T^3 - 2*T^2 + 4*T + 8), 1]
+  det = [T - 2, 5; T + 2, 5]   det^2 == (T^2-4)^(2 t_g): 1
+  T = -5/2: signature of (-1)^(g/2) G = [3, 3]
+  T = -1/2: signature of (-1)^(g/2) G = [6, 0]
+  T = 0: signature of (-1)^(g/2) G = [6, 0]
+  T = 3/2: signature of (-1)^(g/2) G = [6, 0]
+  T = 5/2: signature of (-1)^(g/2) G = [3, 3]
+  T = 82/9: signature of (-1)^(g/2) G = [3, 3]
+  T = 2: rank 2   Catalan C_(g/2) = 2
+  T = -2: rank 2   Catalan C_(g/2) = 2
+g = 6: size 20, t_g = 22
+  charpoly factors: [x^3 + (-T^3 - 2*T^2 - 2*T + 20)*x^2 + (2*T^5 - 3*T^4 + 2*T^3 - 12*T^2 - 40*T + 96)*x + (T^7 - 2*T^6 - 12*T^5 + 24*T^4 + 48*T^3 - 96*T^2 - 64*T + 128), 2; x^3 + (T^3 - 2*T^2 + 2*T + 20)*x^2 + (-2*T^5 - 3*T^4 - 2*T^3 - 12*T^2 + 40*T + 96)*x + (-T^7 - 2*T^6 + 12*T^5 + 24*T^4 - 48*T^3 - 96*T^2 + 64*T + 128), 2; x^4 + (-T^3 + 4*T^2 - 12*T + 40)*x^3 + (-4*T^5 + T^4 - 4*T^3 - 53*T^2 - 16*T + 388)*x^2 + (T^7 + 8*T^6 + 52*T^5 - 56*T^4 - 356*T^3 - 152*T^2 + 528*T + 992)*x + (-T^8 + 4*T^7 + 8*T^6 - 48*T^5 + 192*T^3 - 128*T^2 - 256*T + 256), 1; x^4 + (T^3 + 4*T^2 + 12*T + 40)*x^3 + (4*T^5 + T^4 + 4*T^3 - 53*T^2 + 16*T + 388)*x^2 + (-T^7 + 8*T^6 - 52*T^5 - 56*T^4 + 356*T^3 - 152*T^2 - 528*T + 992)*x + (-T^8 - 4*T^7 + 8*T^6 + 48*T^5 - 192*T^3 - 128*T^2 + 256*T + 256), 1]
+  det = [T - 2, 22; T + 2, 22]   det^2 == (T^2-4)^(2 t_g): 1
+  T = -5/2: signature of (-1)^(g/2) G = [10, 10]
+  T = -1/2: signature of (-1)^(g/2) G = [20, 0]
+  T = 0: signature of (-1)^(g/2) G = [20, 0]
+  T = 3/2: signature of (-1)^(g/2) G = [20, 0]
+  T = 5/2: signature of (-1)^(g/2) G = [10, 10]
+  T = 82/9: signature of (-1)^(g/2) G = [10, 10]
+  T = 2: rank 5   Catalan C_(g/2) = 5
+  T = -2: rank 5   Catalan C_(g/2) = 5
+g = 8: size 70, t_g = 93
+  det = [T - 2, 93; T + 2, 93]   det^2 == (T^2-4)^(2 t_g): 1
+  T = -5/2: signature of (-1)^(g/2) G = [35, 35]
+  T = -1/2: signature of (-1)^(g/2) G = [70, 0]
+  T = 0: signature of (-1)^(g/2) G = [70, 0]
+  T = 3/2: signature of (-1)^(g/2) G = [70, 0]
+  T = 5/2: signature of (-1)^(g/2) G = [35, 35]
+  T = 82/9: signature of (-1)^(g/2) G = [35, 35]
+  T = 2: rank 14   Catalan C_(g/2) = 14
+  T = -2: rank 14   Catalan C_(g/2) = 14

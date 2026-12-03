@@ -1,0 +1,139 @@
+# Anchors of the statements (moved from the body to Appendix A, 2026-12-01).
+# Each entry: the label of a statement of the body and the Lean declarations of the companion on which it rests.
+statements:
+  - label: prop:operations
+    section: "Operations on Tate data"
+    file: parts/s03c-functoriality.tex
+    declarations: [MUT.Kernel.pol_sum,MUT.Kernel.pol_tensor]
+  - label: prop:real-shadow
+    section: "Quadratic forms over the rationals"
+    file: parts/s04-stratification.tex
+    declarations: [MUT.Kernel.hasseInf_pair,MUT.Kernel.hasseInf_eq,MUT.Kernel.shadow_eq_finInv,MUT.Kernel.finInv_eq_iff,MUT.Kernel.finInv_add_four,MUT.Kernel.choose_two_add_four]
+  - label: thm:FT1
+    section: "The stratification theorem"
+    file: parts/s04-stratification.tex
+    declarations: [MUT.Kernel.finInv_eq_iff,MUT.Kernel.finInv_mod_four,MUT.Kernel.decide_le3]
+  - label: cor:layer1-criterion
+    section: "The Hodge-type conjecture as a statement about strata"
+    file: parts/s04-stratification.tex
+    declarations: [MUT.Kernel.decide_le3,MUT.Kernel.blind_rank4]
+  - label: lem:real-shadow-forms
+    section: "The Hasse barrier"
+    file: parts/s05-hasse.tex
+    declarations: [MUT.Kernel.hasse_barrier_forms,MUT.Kernel.not_posDef_of_neg,MUT.Kernel.posDef_of_pos,MUT.Kernel.hasse_barrier,MUT.Kernel.blind_set_nontrivial]
+  - label: thm:FT2
+    section: "The Hasse barrier"
+    file: parts/s05-hasse.tex
+    declarations: [MUT.Kernel.hasse_barrier,MUT.Kernel.blind_rank4,MUT.Kernel.decide_le3,MUT.Kernel.hermitian_barrier,MUT.Kernel.finInvU_eq_iff]
+  - label: prop:oddity
+    section: "Integral data see no more than rational data"
+    file: parts/s05-hasse.tex
+    declarations: [MUT.Arthur.sig_mod8_iff]
+  - label: prop:perm-inertia
+    section: "Permutation forms"
+    file: parts/s05-hasse.tex
+    declarations: [SC2.Deficit.permForm_posDef_iff,SC2.Deficit.deficit_posDef_iff,MUT.Arthur.Fc_hyperbolic]
+  - label: prop:four-squares
+    section: "The sum of four squares and its negative"
+    file: parts/s05b-examples.tex
+    declarations: [MUT.Arthur.quat_gram,MUT.Arthur.quat_flip,MUT.Arthur.quat_det,MUT.Arthur.neg_one_four_squares_mod8]
+  - label: lem:rosati-kron
+    section: "The Rosati form of a symmetric matrix"
+    file: parts/s06-compactness.tex
+    declarations: [MUT.Kernel.rosati_eq_kronecker]
+  - label: lem:rosati-rank-one
+    section: "The Rosati form of a symmetric matrix"
+    file: parts/s06-compactness.tex
+    declarations: [MUT.Kernel.rosati_rank_one]
+  - label: prop:rosati-core
+    section: "The Rosati form of a symmetric matrix"
+    file: parts/s06-compactness.tex
+    declarations: [MUT.Kernel.rosati_pos_of_posDef,MUT.Kernel.posDef_of_rosati_pos,MUT.Kernel.kottwitz_rosati_iff]
+  - label: lem:compact-definite
+    section: "The Rosati form of a symmetric matrix"
+    file: parts/s06-compactness.tex
+    declarations: [MUT.Arthur.boost_isometry]
+  - label: thm:FT3
+    section: "Polarisation as compactness"
+    file: parts/s06-compactness.tex
+    declarations: [MUT.Kernel.kottwitz_rosati_iff,MUT.Arthur.boost_isometry]
+  - label: prop:cartan-core
+    section: "Cartan data"
+    file: parts/s06-compactness.tex
+    declarations: [MUT.Kernel.cartan_principle]
+  - label: prop:source-basic
+    section: "The four sources of positivity"
+    file: parts/s06-compactness.tex
+    declarations: [SC2.RamanujanHodge.gram_posDef,SC2.RamanujanHodge.lagrange_gram_posDef,SC2.Deficit.deficit_posDef_iff]
+  - label: thm:FT4
+    section: "The four sources of positivity"
+    file: parts/s06-compactness.tex
+    declarations: [MUT.Kernel.cartan_principle]
+  - label: prop:pol-calculus
+    section: "The calculus of polarisations"
+    file: parts/s07-universe.tex
+    declarations: [MUT.Kernel.pol_sum,MUT.Kernel.pol_tensor,MUT.Kernel.pol_dual,MUT.Kernel.pol_sub,MUT.Kernel.pol_twist]
+  - label: thm:FT5
+    section: "The Shimura chart"
+    file: parts/s07-universe.tex
+    declarations: [SC2.RamanujanHodge.gram_posDef,SC2.RamanujanHodge.posDef_of_gauge,SC2.RamanujanHodge.gauge_congr,SC2.RamanujanHodge.lagrange_gram_posDef]
+  - label: thm:FT6
+    section: "Dissolution inside the universe"
+    file: parts/s07-universe.tex
+    declarations: [MUT.Kernel.pol_sum,MUT.Kernel.pol_tensor,MUT.Kernel.pol_sub]
+  - label: prop:quantitative
+    section: "Walls and the quantitative form"
+    file: parts/s07-universe.tex
+    declarations: [SC2.Deficit.deficit_posDef_iff,SC2.Universe.U5_hyperbolic,MUT.Arthur.Fc_hyperbolic]
+  - label: thm:FT7
+    section: "The bridge theorem"
+    file: parts/s08-bridge.tex
+    declarations: [MUT.Kernel.bridge_posDef,MUT.Kernel.bridge_known,MUT.Kernel.pol_sub,MUT.Kernel.pol_twist]
+  - label: rem:dissolution
+    section: "The bridge theorem"
+    file: parts/s08-bridge.tex
+    declarations: [MUT.Kernel.dissolution_iff]
+  - label: thm:FT8
+    section: "The reductions"
+    file: parts/s08-bridge.tex
+    declarations: [MUT.Kernel.bridge_known]
+  - label: thm:laurent
+    section: "The Laurent identity"
+    file: parts/s09-arthur.tex
+    declarations: [SC2.SpinCert.spin_gram_g4,SC2.SpinCert.spin_gram_g6]
+  - label: prop:V-square
+    section: "The spin flip"
+    file: parts/s09-arthur.tex
+    declarations: [MUT.Arthur.det_Vz,MUT.Arthur.Vz_det_ne_zero]
+  - label: thm:FT9
+    section: "Statement and proof"
+    file: parts/s09-arthur.tex
+    declarations: [MUT.Arthur.spin_flip_g4,MUT.Arthur.det_Vz,MUT.Arthur.Vz_det_ne_zero,MUT.Arthur.Fc_hyperbolic,MUT.Arthur.eisenstein_reflection_g4,MUT.Arthur.G4_arthur_not_posDef,MUT.Arthur.rev_moved_card,MUT.Arthur.rev_rev,SC2.RamanujanHodge.lagU_isUnit,MUT.Arthur.Hb_det,MUT.Arthur.Dpm_not_posDef]
+  - label: cor:gram-signature
+    section: "Signatures on the real line"
+    file: parts/s09-arthur.tex
+    declarations: [MUT.Arthur.G4_arthur_not_posDef,SC2.RamanujanHodge.G4_posDef]
+  - label: thm:lagrange-bezout
+    section: "The Lagrange--Bezout identity"
+    file: parts/s09c-unitary.tex
+    declarations: [SC2.RamanujanHodge.vandermonde_mul_lagU,SC2.RamanujanHodge.lagU_isUnit,SC2.RamanujanHodge.lagrange_gram_posDef,SC2.Deficit.deficit_posDef_iff]
+  - label: thm:FT10
+    section: "Two charts on the trivial part"
+    file: parts/s10-fourfold.tex
+    declarations: [MUT.Arthur.spin_flip_g4,MUT.Arthur.eisenstein_reflection_g4,MUT.Arthur.Fc_hyperbolic,MUT.Arthur.Vz_det_ne_zero]
+  - label: thm:FT11
+    section: "The second-order motive of \texorpdfstring{$X$"
+    file: parts/s10-fourfold.tex
+    declarations: [SC2.RamanujanHodge.s5_cusp_posDef,SC2.RamanujanHodge.s5_cusp_posDef_p5,MUT.Arthur.eisenstein_reflection_g4]
+  - label: thm:FT12
+    section: "Discriminants of uniformised blocks"
+    file: parts/s10-fourfold.tex
+    declarations: [SC2.RamanujanHodge.G4_quad,SC2.RamanujanHodge.G4_posDef,SC2.S5.T_in_interval,SC2.S5.generic]
+  - label: thm:gac-hsc
+    section: "The Riemann hypothesis implies the Hodge-type conjecture, modulo reflection"
+    file: parts/s12-gac.tex
+    declarations: [MUT.Kernel.cartan_principle,MUT.Kernel.pol_tensor]
+  - label: thm:hsc-tempered
+    section: "The converse: positivity implies temperedness"
+    file: parts/s12-gac.tex
+    declarations: [MUT.Kernel.cartan_principle,SC2.Deficit.deficit_posDef_iff]

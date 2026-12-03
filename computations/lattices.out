@@ -1,0 +1,14 @@
+E8: det 1, even True, signature (8, 0)
+H^4: det 1, even True, signature (4, 4)
+E8(-1): det 1, even True, signature (0, 8)
+s = 0: disc 1, Hasse_2 1, admissible True
+s = 1: disc -1, Hasse_2 1, admissible False
+s = 2: disc 1, Hasse_2 -1, admissible False
+s = 3: disc -1, Hasse_2 -1, admissible False
+s = 4: disc 1, Hasse_2 1, admissible True
+s = 5: disc -1, Hasse_2 1, admissible False
+s = 6: disc 1, Hasse_2 -1, admissible False
+s = 7: disc -1, Hasse_2 -1, admissible False
+s = 8: disc 1, Hasse_2 1, admissible True
+m(8) = 1/696729600  m(16) = 691/277667181515243520000
+ALL PASS

@@ -1,0 +1,9 @@
+g = 2: Laurent identity at z = 2, 3/5: True
+g = 4: Laurent identity at z = 2, 3/5: True
+g = 6: Laurent identity at z = 2, 3/5: True
+g = 8: Laurent identity at z = 2, 3/5: True
+g = 2: orders of the singular values grouped: dimensions [1, 1], multiplicities m_j [1, 1]; |(S^2 - j(j+1)) W_j| = ['1.41e-8', '1.41e-8']
+g = 4: orders of the singular values grouped: dimensions [2, 3, 1], multiplicities m_j [2, 3, 1]; |(S^2 - j(j+1)) W_j| = ['2.67e-8', '5.66e-8', '4.9e-8']
+g = 6: orders of the singular values grouped: dimensions [5, 9, 5, 1], multiplicities m_j [5, 9, 5, 1]; |(S^2 - j(j+1)) W_j| = ['6.33e-8', '1.03e-7', '2.26e-7', '1.7e-7']
+g = 8: orders of the singular values grouped: dimensions [14, 28, 20, 7, 1], multiplicities m_j [14, 28, 20, 7, 1]; |(S^2 - j(j+1)) W_j| = ['1.34e-7', '2.88e-7', '3.91e-7', '5.39e-7', '4.69e-7']
+ALL PASS

@@ -1,0 +1,98 @@
+# Numbers printed in AHM III and the computation output that records each (gate "data"): `paper` is a regular expression that
+# must occur in the source of the paper, `value` one that must occur in `file` (paths relative to paper work/).
+- name: mass of rank 16
+  paper: '691/277667181515243520000'
+  file: ../theory/compute/lattices.out
+  value: 'm\(16\) = 691/277667181515243520000'
+- name: mass of rank 8
+  paper: '1/696729600'
+  file: ../theory/compute/lattices.out
+  value: 'm\(8\) = 1/696729600'
+- name: Brandt module p = 11
+  paper: 'p=11\$ the two supersingular invariants are \$j=1728\$ and \$j=0\$'
+  file: ../theory/compute/ss_brandt.out
+  value: '\[11, 2, \[1, 0\], \[2, 3\], 5/6, 1, \[1, 2; 3, 0\], 1'
+- name: Brandt module p = 101 cuspidal polynomial
+  paper: 'x\^\{7\}-13x\^\{5\}\+2x\^\{4\}\+47x\^\{3\}-16x\^\{2\}-43x\+14'
+  file: ../theory/compute/ss_brandt.out
+  value: 'x\^7 - 13\*x\^5 \+ 2\*x\^4 \+ 47\*x\^3 - 16\*x\^2 - 43\*x \+ 14'
+- name: Hom lattice counts End(E_1728), p = 11
+  paper: '\$4\$ & \$4\$ & \$8\$ & \$20\$ & \$16\$ & \$32\$ & \$16\$'
+  file: ../theory/compute/ss_theta.out
+  value: '\[4, 4, 8, 20, 16, 32, 16\]'
+- name: Hom lattice counts End(E_0), p = 11
+  paper: '\$6\$ & \$0\$ & \$6\$ & \$24\$ & \$18\$ & \$36\$ & \$12\$'
+  file: ../theory/compute/ss_theta.out
+  value: '\[6, 0, 6, 24, 18, 36, 12\]'
+- name: split prime 79, pi_1 at c = 13
+  paper: '\$3-11\\phi\$'
+  file: ../theory/compute/split_eigen.out
+  value: '\[79, 2, 3, -11\*t \+ 3, -t \+ 9'
+- name: split prime 47, pi_1 at c = 18
+  paper: '\$2-8\\phi\$'
+  file: ../theory/compute/split_eigen.out
+  value: '\[47, 1, 4, -8\*t \+ 2, -2'
+- name: charpoly of G4
+  paper: 'q_\{\+\}\(x\)&=x\^\{2\}-\(T\^\{2\}\+3T\+8\)\\,x\+\(T-2\)\^\{2\}\(T\+2\)'
+  file: ../theory/compute/g4_spectrum.out
+  value: 'x\^2 \+ \(-T\^2 - 3\*T - 8\)\*x \+ \(T\^3 - 2\*T\^2 - 4\*T \+ 8\)'
+- name: margin at T = -238/121
+  paper: '2\.4397\\cdot10\^\{-4\}'
+  file: ../theory/compute/g4_spectrum.out
+  value: 'least eigenvalue 0\.000243967'
+- name: inert prime 11, pi_2 Hasse primes
+  paper: '\$2,\\ 71\$'
+  file: ../theory/compute/g4_spectrum.out
+  value: 'pi2 p=11 a=-42 .*\n.*Hasse -1 at \[2, 71\]'
+- name: ranks at the boundary
+  paper: 'ranks at \$T=\\pm2\$ are \$1,2,5,14\$'
+  file: ../theory/compute/g_spectra.out
+  value: 'T = 2: rank 14   Catalan C_\(g/2\) = 14'
+- name: determinant exponents
+  paper: 't_g=1,5,22,93'
+  file: ../theory/compute/g_spectra.out
+  value: 'g = 8: size 70, t_g = 93'
+- name: boundary order g = 8
+  paper: '\$4\.0001\$ for \$g=2,4,6,8\$'
+  file: ../theory/compute/g_margin.out
+  value: 'g = 8: .*local exponents: 4\.001'
+- name: degenerate Lagrange-Bezout identity
+  paper: 'holds in all \$24\$ cases'
+  file: ../theory/compute/bezout_degenerate.out
+  value: '24 cases; ALL PASS'
+- name: Weil numbers of elliptic curves
+  paper: '\(\\pm1;\\ -19\)'
+  file: ../theory/compute/weil_numbers.out
+  value: '\(-1, -19\)'
+- name: Kneser operator T_2 in rank 16
+  paper: '14670&18225\\\\12870&20025'
+  file: ../theory/compute/kneser16.out
+  value: '\[14670, 18225; 12870, 20025\]'
+- name: Kneser eigenvalues in rank 16
+  paper: '\$1800\$, on the function \$f_1\$'
+  file: ../theory/compute/kneser16.out
+  value: 'charpoly \[x - 32895, 1; x - 1800, 1\]'
+- name: Kneser eigenfunction in rank 16
+  paper: 'f_1\(E_8\\perp E_8\)=-405\$ and \$f_1\(D_\{16\}\^\{\+\}\)=286'
+  file: ../theory/compute/kneser16.out
+  value: 'eigenfunction of 1800: \[-405, 286\]   orthogonal to the constants for the mass pairing: 1'
+- name: mass of rank 24
+  paper: '1027637932586061520960267\}\{129477933340026851560636148613120000000'
+  file: ../theory/compute/niemeier.out
+  value: 'm\(24\) = 1027637932586061520960267/129477933340026851560636148613120000000; sum over the 24 Niemeier lattices equal: True'
+- name: Niemeier parameters checked
+  paper: 'Chenevier--Lannes \\cite\[Ch.~I, Thm.~E\]'
+  file: ../theory/compute/niemeier.out
+  value: 'Theorem E: 24 parameters, distinct True, dimension 24 and character of the trivial representation: True; tempered ones: \[\]'
+- name: boundary orders g = 8
+  paper: '\(14,28,20,7,1\)'
+  file: ../theory/compute/g_orders.out
+  value: 'number n_j of eigenvalues vanishing to order j = 0..4: \[14, 28, 20, 7, 1\]'
+- name: boundary coefficient kappa_6
+  paper: 'kappa_6=\\tfrac4\{195\}'
+  file: ../theory/compute/g_orders.out
+  value: 'kappa = 4/195'
+- name: boundary coefficient kappa_8
+  paper: 'kappa_8=\\tfrac\{16\}\{15575\}'
+  file: ../theory/compute/g_orders.out
+  value: 'kappa = 16/15575'

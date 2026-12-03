@@ -1,0 +1,8 @@
+rank 8: isotropic lines 135  (2^3+1)(2^4-1) = 135  predicted 2^3 tr c_2([7]+[1]) = 135
+rank 16: isotropic lines 32895, 32895   (2^7+1)(2^8-1) = 32895
+T_2 (rows E8+E8, D16+; columns: number of neighbours of each class) = [14670, 18225; 12870, 20025]
+eigenvalues [1800.0000000000000000000000000000000000 + 0.E-38*I, 32895.000000000000000000000000000000000 + 0.E-38*I]~   charpoly [x - 32895, 1; x - 1800, 1]
+|O(E8+E8)| = 970864271032320000  |O(D16+)| = 685597979049984000  T(L,M)/|O(L)| = T(M,L)/|O(M)|: 1
+predicted 2^7 tr c_2([15]+[1]) = 32895   predicted 2^7 tr c_2(Delta_11[4]+[7]+[1]) = 1800  (error -117)
+eigenfunction of 1800: [-405, 286]   orthogonal to the constants for the mass pairing: 1
+ALL PASS: 1

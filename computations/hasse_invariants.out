@@ -1,0 +1,21 @@
+3H (H^4((P^1)^4) cup form): signature (3,3)  disc sqfree -1  Hasse_inf -1
+    Hasse at finite primes: [[2, -1]]
+p=3 Eisenstein G4(82/9): signature (3,3)  disc sqfree -1  Hasse_inf -1
+    Hasse at finite primes: [[2, -1], [3, 1], [5, 1], [11, 1], [23, 1], [59, 1], [313, 1]]
+p=5 Eisenstein G4(626/25): signature (3,3)  disc sqfree -1  Hasse_inf -1
+    Hasse at finite primes: [[2, -1], [3, 1], [5, 1], [11, 1], [13, 1], [263, 1], [65521, 1]]
+p=3 cusp a=-8  G4(-8/9): signature (6,0)  disc sqfree 65  Hasse_inf 1
+    Hasse at finite primes: [[2, 1], [3, 1], [5, -1], [7, 1], [11, 1], [13, -1], [113, 1]]
+p=3 cusp a=-16 G4(-16/9): signature (6,0)  disc sqfree 17  Hasse_inf 1
+    Hasse at finite primes: [[2, 1], [3, 1], [5, 1], [11, 1], [13, 1], [17, 1], [19, 1]]
+p=5 cusp a=6   G4(6/25): signature (6,0)  disc sqfree 154  Hasse_inf 1
+    Hasse at finite primes: [[2, -1], [3, 1], [5, 1], [7, -1], [11, 1], [47, 1], [53, 1], [643, 1]]
+p=5 cusp a=-38 G4(-38/25): signature (6,0)  disc sqfree 66  Hasse_inf 1
+    Hasse at finite primes: [[2, 1], [3, 1], [5, 1], [11, 1], [23, 1], [31, 1], [449, 1]]
+p=3 Eisenstein: sign (3,3)  disc -1  finite Hasse = -1 at [2]   (3H: sign (3,3), disc -1, Hasse -1 at [2])
+p=5 Eisenstein: sign (3,3)  disc -1  finite Hasse = -1 at [2]   (3H: sign (3,3), disc -1, Hasse -1 at [2])
+p=7 Eisenstein: sign (3,3)  disc -1  finite Hasse = -1 at [2]   (3H: sign (3,3), disc -1, Hasse -1 at [2])
+p=11 Eisenstein: sign (3,3)  disc -1  finite Hasse = -1 at [2]   (3H: sign (3,3), disc -1, Hasse -1 at [2])
+p=13 Eisenstein: sign (3,3)  disc -1  finite Hasse = -1 at [2]   (3H: sign (3,3), disc -1, Hasse -1 at [2])
+p=17 Eisenstein: sign (3,3)  disc -1  finite Hasse = -1 at [2]   (3H: sign (3,3), disc -1, Hasse -1 at [2])
+p=19 Eisenstein: sign (3,3)  disc -1  finite Hasse = -1 at [2]   (3H: sign (3,3), disc -1, Hasse -1 at [2])

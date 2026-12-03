@@ -1,0 +1,19 @@
+charpoly G4(T) = [x + (T^2 - 4), 2; x^2 + (-T^2 - 3*T - 8)*x + (T^3 - 2*T^2 - 4*T + 8), 1; x^2 + (-T^2 + 3*T - 8)*x + (-T^3 - 2*T^2 + 4*T + 8), 1]
+det G4(T) = [T - 2, 5; T + 2, 5]
+trace G4(T) = 24
+pi1 p=3 a=-8 T=-8/9  eigenvalues of G4(T): [64051/200000, 2743603/1000000, 3209877/1000000, 3209877/1000000, 1689927/500000, 2227307/200000]~  4N-a^2 = [2, 2; 5, 1; 13, 1]  core = 65
+      rank-12 block: signature (12,0)  disc 1  finite Hasse product 1  Hasse -1 at [5, 13]  det G4 = (4-T^2)^5: 1  core(det G4) = 65
+pi2 p=3 a=-16 T=-16/9  eigenvalues of G4(T): [5659/500000, 303807/500000, 419753/500000, 419753/500000, 5219547/1000000, 16482509/1000000]~  4N-a^2 = [2, 2; 17, 1]  core = 17
+      rank-12 block: signature (12,0)  disc 1  finite Hasse product 1  Hasse -1 at []  det G4 = (4-T^2)^5: 1  core(det G4) = 17
+pi1 p=5 a=6 T=6/25  eigenvalues of G4(T): [175679/200000, 758631/500000, 2464/625, 2464/625, 2910169/500000, 1579841/200000]~  4N-a^2 = [2, 5; 7, 1; 11, 1]  core = 154
+      rank-12 block: signature (12,0)  disc 1  finite Hasse product 1  Hasse -1 at [2, 11]  det G4 = (4-T^2)^5: 1  core(det G4) = 154
+pi2 p=5 a=-38 T=-38/25  eigenvalues of G4(T): [2737/50000, 169031/125000, 1056/625, 1056/625, 549769/125000, 740783/50000]~  4N-a^2 = [2, 5; 3, 1; 11, 1]  core = 66
+      rank-12 block: signature (12,0)  disc 1  finite Hasse product 1  Hasse -1 at [3, 11]  det G4 = (4-T^2)^5: 1  core(det G4) = 66
+pi1 p=11 a=-238 T=-238/121  eigenvalues of G4(T): [61/250000, 88479/1000000, 131139/1000000, 131139/1000000, 1469889/250000, 4442361/250000]~  4N-a^2 = [2, 7; 3, 1; 5, 1]  core = 30
+      rank-12 block: signature (12,0)  disc 1  finite Hasse product 1  Hasse -1 at []  det G4 = (4-T^2)^5: 1  core(det G4) = 30
+pi2 p=11 a=-42 T=-42/121  eigenvalues of G4(T): [381771/500000, 211181/125000, 969879/250000, 969879/250000, 5389713/1000000, 1049783/125000]~  4N-a^2 = [2, 5; 5, 2; 71, 1]  core = 142
+      rank-12 block: signature (12,0)  disc 1  finite Hasse product 1  Hasse -1 at [2, 71]  det G4 = (4-T^2)^5: 1  core(det G4) = 142
+margin at T = -238/121: least eigenvalue 0.00024396710489352149081180747922999061510  lower bound 0.00024396375537220578114049624896196281039  upper bound 0.00048792751074441156228099249792392562079  inside: 1
+T = 82/9: signature of G4(T) (3,3)
+T = 626/25: signature of G4(T) (3,3)
+T = 14642/121: signature of G4(T) (3,3)

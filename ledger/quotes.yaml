@@ -1,0 +1,92 @@
+# Quotations of AHM III (gate quotes), copied verbatim from the verified ledger of AHM II (read only, 2026-11-30).
+- id: G69-existence
+  source: grothendieck1969
+  locator: §1, p. 193
+  witness: lit/StandardConjs.pdf, page 1
+  status: primary
+  text: The first is an existence assertion for algebraic cycles (considerably weaker than the Tate conjectures), and is inspired by and formally analogous to Lefschetz's structure theorem on the cohomology of a smooth projective variety over the complex field.
+- id: G69-positivity
+  source: grothendieck1969
+  locator: §1, p. 193
+  witness: lit/StandardConjs.pdf, page 1
+  status: primary
+  text: The second is a statement of positivity, generalising Weil's well-known positivity theorem in the theory of abelian varieties. It is formally analogous to the famous Hodge inequalities, and is in fact a consequence of these in characteristic zero.
+- id: G69-amenable
+  source: grothendieck1969
+  locator: §3, p. 196
+  witness: lit/StandardConjs.pdf, page 4
+  status: primary
+  text: The conjecture seems to be most amenable in the form B. Note that B(X) is stable for products, hyperplane sections and specialisations.
+- id: G69-weil
+  source: grothendieck1969
+  locator: §4, Remark (2), p. 197
+  witness: lit/StandardConjs.pdf, page 5
+  status: primary
+  text: Thus, this implies all of Weil's conjectures.
+- id: G69-motives
+  source: grothendieck1969
+  locator: Conclusions, p. 198
+  witness: lit/StandardConjs.pdf, page 6
+  status: primary
+  text: The proof of the two standard conjectures would yield results going considerably further than Weil's conjectures. They would form the basis of the so-called "theory of motives" which is a systematic theory of "arithmetic properties" of algebraic varieties, as embodied in their groups of classes
+    of cycles for numerical equivalence.
+- id: G69-urgent
+  source: grothendieck1969
+  locator: Conclusions, p. 198
+  witness: lit/StandardConjs.pdf, page 6
+  status: primary
+  text: Alongside the problem of resolution of singularities, the proof of the standard conjectures seems to me to be the most urgent task in algebraic geometry.
+- id: RS-ultime
+  source: grothendieck-recoltes
+  locator: Promenade à travers une œuvre, §16 « Les motifs – ou le cœur dans le cœur »
+  witness: lit/RetSbis.pdf (Carmona transcription, SHA-256 155bd405…3966), p. 62
+  status: primary
+  text: Ainsi, le motif associé à une variété algébrique constituerait l'invariant cohomologique "ultime", "par excellence", dont tous les autres (associés aux différentes théories cohomologiques possibles) se déduiraient, comme autant d'"incarnations" musicales, ou de "réalisations" différentes.
+- id: RS-motif-commun
+  source: grothendieck-recoltes
+  locator: Promenade, §16
+  witness: lit/RetSbis.pdf, p. 62
+  status: primary
+  text: Par ce terme, j'entends suggérer qu'il s'agit du "motif commun" (ou de la "raison commune") sous-jacent à cette multitude d'invariants cohomologiques différents associés à la variété
+- id: RS-quintessence
+  source: grothendieck-recoltes
+  locator: Promenade, §16
+  witness: lit/RetSbis.pdf, p. 61
+  status: primary
+  text: Et les quelques phénomènes-clef dégages dans les conjectures standard peuvent être vus comme formant une sorte de quintessence ultime du thème motivique, comme le "souffle" vital de ce thème subtil entre tous, de ce "cœur dans le cœur" de la géométrie nouvelle.
+  note: Verbatim from the transcription, which prints « dégages » (accent missing) and has a footnote mark (**) after « standard », omitted here. Before quoting, check the typescript facsimile RS0orig.pdf; if it reads « dégagés », quote that witness instead.
+- id: RS-yoga
+  source: grothendieck-recoltes
+  locator: Promenade, §16
+  witness: lit/RetSbis.pdf, p. 63
+  status: primary
+  text: Qu'il me suffise de dire que les "conjectures standard" découlent le plus naturellement du monde de ce yoga des motifs.
+- id: RS-fondamentales
+  source: grothendieck-recoltes
+  locator: Promenade, §16
+  witness: lit/RetSbis.pdf, p. 63
+  status: primary
+  text: Ces conjectures m'apparaissaient, et m'apparaissent aujourd'hui encore, comme l'une des deux questions les plus fondamentales qui se posent en géométrie algébrique.
+- id: GS64-motif
+  source: grothendieck-serre-correspondance
+  locator: letter of 16 August 1964; Correspondance Grothendieck–Serre (SMF 2001), p. 173 (locator as given in the AMS volume ULECT 61, Introduction)
+  witness: lit/milne-MOT102.pdf, footnote 11 (Milne, What is a motive?)
+  status: secondary
+  text: I call a "motif" over k something like an ℓ-adic cohomology group of an algebraic scheme over k, but considered as independent of ℓ, and with its "integral" structure, or, let us say for the moment "Q" structure, deduced from the theory of algebraic cycles.
+  translator: J. S. Milne
+  note: 'The English text is Milne''s translation, verbatim. His French transcription in the same footnote has visible slips ("group", "indépendent", "déduire"), so the paper does not quote the French until the SMF edition is read. TODO P3: read p. 173 of the SMF edition, add the French, and change status
+    to primary.'
+- id: RS-mer
+  source: grothendieck-recoltes
+  locator: Récoltes et Semailles, §122 « La mer qui monte... »
+  witness: lit/RetSbis.pdf (Carmona transcription), p. 687, text layer, read 2026-11-30
+  status: primary
+  text: L'autre est celle de la mer. La mer s'avance insensiblement et sans bruit, rien ne semble se passer rien ne bouge l'eau est si loin on l'entend à peine... Pourtant elle finit par entourer la substance rétive, celle-ci peu à peu devient une presqu'île, puis une île, puis un îlot, qui finit par
+    être submergé à son tour, comme s'il s'était finalement dissous dans l'océan s'étendant à perte de vue...
+  note: Verbatim from the transcription, whose punctuation after « se passer » and « ne bouge » is as printed there.
+- id: RS-dissous
+  source: grothendieck-recoltes
+  locator: Récoltes et Semailles, §123
+  witness: lit/RetSbis.pdf (Carmona transcription), p. 689, text layer, read 2026-11-30
+  status: primary
+  text: de questions ouvertes qui se sont trouvées résolues (ou plutôt, "dissoutes") par "l'approche de la mer qui monte".

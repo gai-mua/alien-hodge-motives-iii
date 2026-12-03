@@ -1,0 +1,11 @@
+Pet on K_-8 = [4, -2; -2, 6]  disc 20   Pet on K_-16 = [2, 0; 0, 2]  disc 4
+pi1 p=3 a=-8 T=-8/9:  W = Pet(x)G4(T), rank 12: signature (12,0)  disc 1  finite Hasse product 1  Hasse -1 at [5, 13]
+      det G4(T) = [2, 10; 5, 5; 13, 5] / Mat([3, 20])   (4-T^2)^5 = 1
+pi2 p=3 a=-16 T=-16/9:  W = Pet(x)G4(T), rank 12: signature (12,0)  disc 1  finite Hasse product 1  Hasse -1 at []
+      det G4(T) = [2, 10; 17, 5] / Mat([3, 20])   (4-T^2)^5 = 1
+pi1 p=5 a=6 T=6/25:  W = Pet(x)G4(T), rank 12: signature (12,0)  disc 1  finite Hasse product 1  Hasse -1 at [2, 11]
+      det G4(T) = [2, 25; 7, 5; 11, 5] / Mat([5, 20])   (4-T^2)^5 = 1
+pi2 p=5 a=-38 T=-38/25:  W = Pet(x)G4(T), rank 12: signature (12,0)  disc 1  finite Hasse product 1  Hasse -1 at [3, 11]
+      det G4(T) = [2, 25; 3, 5; 11, 5] / Mat([5, 20])   (4-T^2)^5 = 1
+pi1: eigenvector coordinates [x, 1]  Pet(w,w) = 10  norm 100  trace 20
+pi2: eigenvector coordinates [-1/5*x + 4/5, 1]  Pet(w,w) = -6/25*x + 124/25  norm 436/25  trace 218/25
