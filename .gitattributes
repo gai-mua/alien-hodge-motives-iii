@@ -3,3 +3,4 @@
 *.png binary
 *.zip binary
 *.gp linguist-detectable=false
+*.gp linguist-vendored=true

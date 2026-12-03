@@ -188,3 +188,4 @@ if __name__ == "__main__":
     r2 = check_unitary(rng)
     r3 = check_theorem_B()
     print("ALL PASS" if (r1 and r2 and r3) else "FAIL")
+# PARI/GP scripts in this directory are computations, not plots.
