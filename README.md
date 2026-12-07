@@ -5,7 +5,7 @@
 <p align="center"><b>Polarization as compactness, the Hasse barrier, and the Grothendieck–Arthur correspondence.</b></p>
 
 <p align="center">
-<a href="https://doi.org/"><img src="https://img.shields.io/badge/DOI--1E5A88?style=flat" alt="DOI"></a>
+<a href="https://doi.org/24789184"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24789184-1E5A88?style=flat" alt="DOI 24789184"></a>
 <a href="https://hexagonmath.org/2612.00360"><img src="https://img.shields.io/badge/Hexagon-2612.00360-1E5A88?style=flat" alt="Hexagon 2612.00360"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/paper-CC%20BY%204.0-0A131E?style=flat" alt="Paper: CC BY 4.0"></a>
 <a href="LICENSE-APACHE"><img src="https://img.shields.io/badge/Lean%20code-Apache%202.0-0A131E?style=flat" alt="Lean code: Apache 2.0"></a>
@@ -125,8 +125,8 @@ positive characteristic. Each paper is deposited and released on its own.
   year         = {2026},
   month        = dec,
   publisher    = {Zenodo},
-  doi          = {},
-  url          = {https://doi.org/}
+  doi          = {24789184},
+  url          = {https://doi.org/24789184}
 }
 ```
 

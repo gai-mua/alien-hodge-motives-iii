@@ -3,6 +3,8 @@ message: "If you use this paper, please cite it as below."
 title: "Alien Hodge Motives III: Motivic Unification"
 version: "1.0.0"
 date-released: "2026-12-03"
+doi: "24789184"
+repository-code: "https://github.com/gai-mua/alien-hodge-motives-iii"
 license: "CC-BY-4.0"
 url: "https://grothendiecklab.com/"
 authors:
